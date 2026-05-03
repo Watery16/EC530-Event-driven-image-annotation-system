@@ -1,0 +1,18 @@
+{
+  "img_cat_demo": [
+    {"object_id": "img_cat_demo_obj_cat", "label": "cat", "bbox": [44, 110, 162, 230], "confidence": 0.98},
+    {"object_id": "img_cat_demo_obj_person", "label": "person", "bbox": [186, 70, 260, 268], "confidence": 0.89}
+  ],
+  "img_dog_demo": [
+    {"object_id": "img_dog_demo_obj_dog", "label": "dog", "bbox": [58, 138, 208, 252], "confidence": 0.97},
+    {"object_id": "img_dog_demo_obj_person", "label": "person", "bbox": [218, 64, 292, 278], "confidence": 0.86}
+  ],
+  "img_truck_demo": [
+    {"object_id": "img_truck_demo_obj_truck", "label": "truck", "bbox": [32, 132, 236, 244], "confidence": 0.96},
+    {"object_id": "img_truck_demo_obj_bicycle", "label": "bicycle", "bbox": [246, 150, 328, 246], "confidence": 0.83}
+  ],
+  "img_market_demo": [
+    {"object_id": "img_market_demo_obj_person", "label": "person", "bbox": [72, 74, 146, 262], "confidence": 0.91},
+    {"object_id": "img_market_demo_obj_fruit_stall", "label": "fruit_stall", "bbox": [178, 136, 328, 246], "confidence": 0.88}
+  ]
+}

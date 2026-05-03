@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "event-driven-image-annotation-system"
+version = "0.1.0"
+description = "EC530 Project 2 scaffold for an event-driven image annotation and retrieval system."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+

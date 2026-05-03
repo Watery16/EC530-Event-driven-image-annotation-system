@@ -1,0 +1,38 @@
+[
+  {
+    "image_id": "img_cat_demo",
+    "path": "sample_data/generated_images/cat_park_scene.svg",
+    "source": "camera_A",
+    "camera": "camera_A",
+    "scene": "cat_in_park",
+    "expected_labels": ["cat", "person"],
+    "location": {"lat": 42.3505, "lng": -71.1054, "place": "Boston University"}
+  },
+  {
+    "image_id": "img_dog_demo",
+    "path": "sample_data/generated_images/dog_walk_scene.svg",
+    "source": "camera_B",
+    "camera": "camera_B",
+    "scene": "dog_walk",
+    "expected_labels": ["dog", "person"],
+    "location": {"lat": 42.3601, "lng": -71.0589, "place": "Boston Common"}
+  },
+  {
+    "image_id": "img_truck_demo",
+    "path": "sample_data/generated_images/truck_street_scene.svg",
+    "source": "camera_C",
+    "camera": "camera_C",
+    "scene": "street_delivery",
+    "expected_labels": ["truck", "bicycle"],
+    "location": {"lat": 40.7128, "lng": -74.0060, "place": "New York City"}
+  },
+  {
+    "image_id": "img_market_demo",
+    "path": "sample_data/generated_images/market_stall_scene.svg",
+    "source": "camera_D",
+    "camera": "camera_D",
+    "scene": "market_stall",
+    "expected_labels": ["person", "fruit_stall"],
+    "location": {"lat": 37.7749, "lng": -122.4194, "place": "San Francisco"}
+  }
+]

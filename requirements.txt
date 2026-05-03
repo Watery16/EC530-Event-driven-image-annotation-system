@@ -1,0 +1,5 @@
+# Cloud / engineering-mode dependencies. Optional for the in-memory pipeline.
+redis>=5.0
+pymongo>=4.6
+faiss-cpu>=1.7
+numpy>=1.24
